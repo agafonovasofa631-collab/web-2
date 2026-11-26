@@ -203,7 +203,7 @@ News.objects.exclude(title='Новость 4')
 В терминале (в папке MySite) выполняем:
 
 ```bash
-python manage.py startapp tasks
+python manage.py startapp post
 ```
 **2. Регистрация приложения в settings.py**
 Открываем файл MySite/settings.py, находим INSTALLED_APPS и добавляем в конец:
