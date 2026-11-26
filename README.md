@@ -16,7 +16,7 @@
 ---
 
 ## Ссылка на репозиторий
-[https://github.com/serafima2007k-code/web-app.git](https://github.com/serafima2007k-code/web-app.git)
+https://github.com/agafonovasofa631-collab/web-2.git
 
 ## Цель работы
 Разработка моделей, получение навыков проведения миграции данных и работы с базой данных.
